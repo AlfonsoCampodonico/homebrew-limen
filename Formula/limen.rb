@@ -11,7 +11,8 @@ class Limen < Formula
   depends_on "openssl@3"
 
   def install
-    bin.install "bin/limen"
+    # bin/limen-compiler too, from 0.9 (the self-hosted compiler built from C)
+    bin.install Dir["bin/*"]
   end
 
   test do
