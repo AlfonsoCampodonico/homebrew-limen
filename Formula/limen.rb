@@ -1,9 +1,9 @@
 class Limen < Formula
   desc "Small compiled language where I/O needs a capability"
   homepage "https://book.limen-lang.org"
-  url "https://github.com/AlfonsoCampodonico/homebrew-limen/releases/download/v0.9.9/limen-0.9.9-macos-arm64.tar.gz"
-  version "0.9.9"
-  sha256 "c925a95c3060a8a70b58d93c20fca904f197162ad8a636246e7c4e17f26a06d6"
+  url "https://github.com/AlfonsoCampodonico/homebrew-limen/releases/download/v0.9.10/limen-0.9.10-macos-arm64.tar.gz"
+  version "0.9.10"
+  sha256 "89a101a563b71c492d9cc911badc1e1ee39368e8dbea6ff619c62bc1359a606f"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
